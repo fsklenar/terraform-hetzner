@@ -153,6 +153,16 @@ resource "hcloud_firewall" "default" {
     ]
   }
 
+  rule {
+    direction = "in"
+    protocol  = "tcp"
+    port      = "465"
+    source_ips = [
+      "0.0.0.0/0"
+    ]
+  }
+
+
 
   rule {
     direction = "in"
