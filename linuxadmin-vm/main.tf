@@ -75,7 +75,8 @@ resource "hcloud_firewall" "default" {
     protocol  = "tcp"
     port      = "22"
     source_ips = [
-      "91.226.113.60/32"
+      "91.226.113.60/32",
+      "91.226.113.62/32"
     ]
   }
 
@@ -149,7 +150,8 @@ resource "hcloud_firewall" "default" {
     protocol  = "tcp"
     port      = "9443"
     source_ips = [
-      "91.226.113.60/32"
+      "91.226.113.60/32",
+      "91.226.113.62/32"
     ]
   }
 
